@@ -1,18 +1,18 @@
 # Computer Graphics Labs (CSE 342)
 
-Organized lab task solutions for **CSE 342: Computer Graphics Lab** (Python / Matplotlib / NumPy + OpenGL/GLUT C++), plus original lab notebooks and notes.
+Organized lab task solutions for **CSE 342: Computer Graphics Lab** as **executed Jupyter notebooks with inline diagrams** (Labs 1–6) plus OpenGL/GLUT C++ programs (Lab 8).
 
 ## Lab Tasks
 
-| Folder | Lab Topic | Language | Files |
+| Folder | Lab Topic | Format | Tasks |
 |---|---|---|---:|
-| [`lab_01_dda`](lab_01_dda/) | Lab 1 — DDA Line Drawing (3 lab tasks + 3 home tasks) | Python | 6 |
-| [`lab_02_bresenham_line`](lab_02_bresenham_line/) | Lab 2 — Bresenham's Line Drawing (4 lab exercises + 4 home tasks) | Python | 8 |
-| [`lab_03_midpoint_line`](lab_03_midpoint_line/) | Lab 3 — Mid-Point Line Generation (`(1, 1)` to `(5, 12)`) | Python | 1 |
-| [`lab_06_3d_transformation`](lab_06_3d_transformation/) | Lab 6 — 3D Transformations (scaling, rotation, cube, reflection, 3D plot) | Python | 5 |
-| [`lab_08_opengl_3d`](lab_08_opengl_3d/) | Lab 8 — OpenGL 3D Transformations (keyboard, mouse, arrows, idle, zoom) | C++ / OpenGL | 5 |
+| [`lab_01_dda/Lab_01_DDA.ipynb`](lab_01_dda/Lab_01_DDA.ipynb) | Lab 1 — DDA Line Drawing (3 lab + 3 home tasks) | Notebook (with plots) | 6 |
+| [`lab_02_bresenham_line/Lab_02_Bresenham_Line.ipynb`](lab_02_bresenham_line/Lab_02_Bresenham_Line.ipynb) | Lab 2 — Bresenham's Line Drawing (4 lab + 4 home tasks) | Notebook (with plots) | 8 |
+| [`lab_03_midpoint_line/Lab_03_Midpoint_Line.ipynb`](lab_03_midpoint_line/Lab_03_Midpoint_Line.ipynb) | Lab 3 — Mid-Point Line Generation (`(1, 1)` to `(5, 12)`) | Notebook (with plot) | 1 |
+| [`lab_06_3d_transformation/Lab_06_3D_Transformation.ipynb`](lab_06_3d_transformation/Lab_06_3D_Transformation.ipynb) | Lab 6 — 3D Scaling, Rotations, Cube, XY Reflection & 3D Plots | Notebook (with 3D plots) | 5 |
+| [`lab_08_opengl_3d/`](lab_08_opengl_3d/) | Lab 8 — OpenGL 3D Transformations (sphere, cone, arrows, idle, zoom) | C++ / OpenGL | 5 |
 
-> **Notes:** Labs 4 (*Bresenham's Circle*) and 5 (*2D Transformation*) had no PDF sheets attached in Classroom/Drive, and Lab 7 was an OpenGL setup guide only. Original Jupyter notebooks covering those topics are preserved in the root folder below.
+> **Notes:** Labs 4 (*Bresenham's Circle*) and 5 (*2D Transformation*) had no PDF sheets attached in Classroom/Drive, and Lab 7 was an OpenGL setup guide only. Original Jupyter notebooks covering those topics are preserved below.
 
 ## Original Notebooks & Notes
 
@@ -22,16 +22,3 @@ Organized lab task solutions for **CSE 342: Computer Graphics Lab** (Python / Ma
 - `Bresen Circle.ipynb` — Bresenham's circle drawing algorithm
 - `Midpoint.ipynb` — Midpoint line/circle rasterization algorithm
 - `Bresenham.docx` — Algorithm notes
-
-## Running
-
-**Python labs (Labs 1–6):**
-```sh
-pip install numpy matplotlib
-python lab_01_dda/02_dda_line_types.py
-```
-
-**OpenGL labs (Lab 8 — Code::Blocks MinGW / FreeGLUT):**
-```sh
-g++ lab_08_opengl_3d/01_move_sphere.cpp -lopengl32 -lglu32 -lglut32 -o app
-```
